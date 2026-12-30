@@ -6,7 +6,7 @@ file,ghost/master/descript.txt2f9370aabe463d700ae18bce22f86917size=322date=20
 file,ghost/master/icon.ico9e533869ba15e1de8dd12feb98981eacsize=318date=2023-06-18T20:41:43
 file,ghost/master/readme-original.txtc9bcf74994000e3a83ec130bb8d1508asize=608date=2026-03-22T05:16:50
 file,ghost/master/system_config.txt1aa9af2b292deb47c6fec394655cf48csize=677date=2023-06-18T20:41:43
-file,ghost/master/yaya.dll9efb5c028f5c8528402a5d90ecb6fb38size=2158592date=2026-10-19T17:12:55
+file,ghost/master/yaya.dll501a25f93c603e870f27d16fed93884csize=2248704date=2026-10-19T17:12:55
 file,ghost/master/yaya.txtd74f407418b0afbaa04e74281189f8e1size=2592date=2023-06-18T20:41:42
 file,ghost/master/yaya_LICENSEff30b473b5e921e3ad6101310fab4203size=1549date=2019-06-13T11:14:08
 file,ghost/master/yaya_bootend.txtb2d8962ccac62691b901bbe9fdf9404bsize=1499date=2023-06-18T20:41:42
